@@ -22,7 +22,7 @@ Homepage = "https://github.com/karlicoss/monzoexport"
 
 [project.optional-dependencies]
 export = ["pymonzo>=2"]
-dal = ["koncurrent"]
+dal = ["koncurrent>=0.3.20261128"]
 dal_demo = ["monzoexport[dal,export]", "pandas", "matplotlib"]
 optional = [
     "hpikit[optional]", # faster JSON parsing and transparent compression
